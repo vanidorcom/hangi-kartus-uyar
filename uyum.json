@@ -1,0 +1,2317 @@
+{
+ "baslik": "Hangi pod cihaza hangi kartuş uyar?",
+ "kaynak": "https://vanidor.com/cihazim",
+ "guncelleme": "26 Aralık 2026",
+ "lisans": "CC BY 4.0",
+ "satirlar": [
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS 6",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-6-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS 6 Mini",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-6-mini-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS 5",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-5-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS 5 Mini",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-5-mini-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS 5 Nano",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-5-nano-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS 4",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-4-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS 4 Mini",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-4-mini-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS 4 Nano",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-4-nano-pod-kit-1350mah",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS Pro 2",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-pro-2-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS Pro",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-pro-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS 3",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-3-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS 3 Mini",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-3-mini-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS 3 Nano",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-3-nano-pod-kit-1000mah",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS 2",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-2-pod-kit-1000mah",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-pod-kit-800mah",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS Mini",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-mini-pod-kit-1000mah",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS Nano",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-nano-pod-kit-1000mah",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS Cube",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-cube-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Vaporesso",
+   "seri": "XROS",
+   "cihaz": "Vaporesso XROS Mini Retro",
+   "parca_turu": "kartuş",
+   "parca": "XROS serisi kartuş, COREX 2.0 ve COREX 3.0",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.7",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/vaporesso-xros-mini-retro-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/vaporesso-xros-series-mesh-kartus-corex-3-0-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Pro",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-pro-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Pro",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-pro-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Pro",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-pro-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Vision",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-vision-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Vision",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-vision-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Vision",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-vision-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Koko",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-koko-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Koko",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-koko-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Koko",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-koko-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Lite",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-lite-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Lite",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-lite-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Lite",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-lite-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Lite SE",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-lite-se-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Lite SE",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-lite-se-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Lite SE",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-lite-se-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Lite Koko",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-lite-koko-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Lite Koko",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-lite-koko-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G5 Lite Koko",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g5-lite-koko-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4 Pro",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-pro-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4 Pro",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-pro-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4 Pro",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-pro-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4 Pro Koko",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-pro-koko-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4 Pro Koko",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-pro-koko-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4 Pro Koko",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-pro-koko-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4 Mini",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-mini-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4 Mini",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-mini-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4 Mini",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-mini-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4 Classic",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-classic-pod-mod-35-w-1400mah",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4 Classic",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-classic-pod-mod-35-w-1400mah",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4 Classic",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-classic-pod-mod-35-w-1400mah",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4 Classic",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-classic-pod-mod-kit-35-w",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4 Classic",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-classic-pod-mod-kit-35-w",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G4 Classic",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-classic-pod-mod-kit-35-w",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3 Pro",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-pro-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3 Pro",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-pro-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3 Pro",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-pro-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3 Pro Koko",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-pro-koko-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3 Pro Koko",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-pro-koko-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3 Pro Koko",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-pro-koko-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3 Lite 25 W",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-lite-25-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3 Lite 25 W",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-lite-25-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3 Lite 25 W",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-lite-25-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3 Lite KOKO 25 W",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-lite-koko-25-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3 Lite KOKO 25 W",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-lite-koko-25-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3 Lite KOKO 25 W",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-lite-koko-25-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3 ECO",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-eco-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3 ECO",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-eco-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G3 ECO",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g3-eco-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn GK3",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-gk3-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn GK3",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-gk3-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn GK3",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-gk3-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn GK3 Tenet",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-gk3-tenet-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn GK3 Tenet",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-gk3-tenet-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn GK3 Tenet",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-gk3-tenet-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn Air 25 W",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-air-25-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn Air 25 W",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-air-25-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn Air 25 W",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-air-25-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn Air R",
+   "parca_turu": "kartuş",
+   "parca": "GPP kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-air-r-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn Air R",
+   "parca_turu": "kartuş",
+   "parca": "GPP Alpha kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-air-r-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn Air R",
+   "parca_turu": "kartuş",
+   "parca": "G3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-air-r-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn A3",
+   "parca_turu": "kartuş",
+   "parca": "A3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.8",
+    "1.0"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-a3-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-a3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn A3S",
+   "parca_turu": "kartuş",
+   "parca": "A3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.8",
+    "1.0"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-a3s-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-a3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn AK3 13 W",
+   "parca_turu": "kartuş",
+   "parca": "A3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.8",
+    "1.0"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-ak3-13-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-a3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn AZ3",
+   "parca_turu": "kartuş",
+   "parca": "A3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.8",
+    "1.0"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-az3-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-a3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn AZ3 Grace",
+   "parca_turu": "kartuş",
+   "parca": "A3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.8",
+    "1.0"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-az3-grace-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-a3-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn A2",
+   "parca_turu": "kartuş",
+   "parca": "A2 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-a2-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-a2-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn A2S",
+   "parca_turu": "kartuş",
+   "parca": "A2 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-a2s-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-a2-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn AK2",
+   "parca_turu": "kartuş",
+   "parca": "A2 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.9",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-ak2-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-a2-kartus-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G2",
+   "parca_turu": "coil",
+   "parca": "G / G2 coil",
+   "kartus_notu": "G2 boş kartuşuyla",
+   "direnc_ohm": [
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g2-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g-g2-mesh-coil-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn GK2 18 W",
+   "parca_turu": "coil",
+   "parca": "G / G2 coil",
+   "kartus_notu": "G2 boş kartuşuyla",
+   "direnc_ohm": [
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-gk2-18-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g-g2-mesh-coil-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn GK2 Vision",
+   "parca_turu": "coil",
+   "parca": "G / G2 coil",
+   "kartus_notu": "G2 boş kartuşuyla",
+   "direnc_ohm": [
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-gk2-vision-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g-g2-mesh-coil-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn GZ2",
+   "parca_turu": "coil",
+   "parca": "G / G2 coil",
+   "kartus_notu": "G2 boş kartuşuyla",
+   "direnc_ohm": [
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-gz2-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g-g2-mesh-coil-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn GZ2 Cyber",
+   "parca_turu": "coil",
+   "parca": "G / G2 coil",
+   "kartus_notu": "G2 boş kartuşuyla",
+   "direnc_ohm": [
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-gz2-cyber-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g-g2-mesh-coil-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn Tenet",
+   "parca_turu": "coil",
+   "parca": "G / G2 coil",
+   "kartus_notu": "G2 boş kartuşuyla",
+   "direnc_ohm": [
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-tenet-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g-g2-mesh-coil-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn Tenet Koko",
+   "parca_turu": "coil",
+   "parca": "G / G2 coil",
+   "kartus_notu": "G2 boş kartuşuyla",
+   "direnc_ohm": [
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-tenet-koko-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g-g2-mesh-coil-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn G",
+   "parca_turu": "coil",
+   "parca": "G / G2 coil",
+   "kartus_notu": "G boş kartuşuyla",
+   "direnc_ohm": [
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g-g2-mesh-coil-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn Koko Prime",
+   "parca_turu": "coil",
+   "parca": "G / G2 coil",
+   "kartus_notu": "G boş kartuşuyla",
+   "direnc_ohm": [
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-koko-prime-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g-g2-mesh-coil-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn X",
+   "parca_turu": "coil",
+   "parca": "G / G2 coil",
+   "kartus_notu": "X boş kartuşuyla",
+   "direnc_ohm": [
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-x-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g-g2-mesh-coil-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn Explorer",
+   "parca_turu": "coil",
+   "parca": "G / G2 coil",
+   "kartus_notu": "Explorer boş kartuşuyla",
+   "direnc_ohm": [
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-explorer-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g-g2-mesh-coil-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn",
+   "parca_turu": "kartuş",
+   "parca": "Koko kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "1.2",
+    "1.4"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-koko-kartus-1-2-ohm-4lu-kutu"
+  },
+  {
+   "marka": "Uwell",
+   "seri": "Caliburn",
+   "cihaz": "Uwell Caliburn Koko",
+   "parca_turu": "kartuş",
+   "parca": "Koko kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "1.2",
+    "1.4"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-koko-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-koko-kartus-1-2-ohm-4lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM Pro 4",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-pro-4-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM 4",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-4-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM Pro 3",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-pro-3-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM 3 Ultra",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-3-ultra-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM Pro 2 30 W",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-pro-2-30-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM Pro 2 DNA",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-pro-2-dna-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM Pro",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-pro-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM SQ Pro 2",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-sq-pro-2-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM SQ Pro",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-sq-pro-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM Go 2",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-go-2-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM Go",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-go-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM Go Lite",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-go-lite-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM SE 2",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-se-2-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM Classic Edition",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-classic-edition-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM SE",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-se-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "XLIM",
+   "cihaz": "OXVA XLIM SQ",
+   "parca_turu": "kartuş",
+   "parca": "XLIM Top Fill V3 kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-xlim-sq-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-xlim-top-fill-v3-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "NeXLIM",
+   "cihaz": "OXVA NeXLIM 2",
+   "parca_turu": "kartuş",
+   "parca": "NeXLIM Dual Mesh kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-nexlim-2-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-nexlim-dual-mesh-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "NeXLIM",
+   "cihaz": "OXVA NeXLIM 2 Mini",
+   "parca_turu": "kartuş",
+   "parca": "NeXLIM Dual Mesh kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-nexlim-2-mini-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-nexlim-dual-mesh-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "NeXLIM",
+   "cihaz": "OXVA NeXLIM",
+   "parca_turu": "kartuş",
+   "parca": "NeXLIM Dual Mesh kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-nexlim-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-nexlim-dual-mesh-kartus-3lu-kutu"
+  },
+  {
+   "marka": "OXVA",
+   "seri": "NeXLIM",
+   "cihaz": "OXVA NeXLIM Go 40 W",
+   "parca_turu": "kartuş",
+   "parca": "NeXLIM Dual Mesh kartuş",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.8",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/oxva-nexlim-go-40-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/oxva-nexlim-dual-mesh-kartus-3lu-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord 6",
+   "parca_turu": "coil",
+   "parca": "RPM 4 coil",
+   "kartus_notu": "boş kartuşuyla",
+   "direnc_ohm": [
+    "0.15",
+    "0.6"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-6-pod-mod",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-rpm-4-mesh-coil-5li-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord 6",
+   "parca_turu": "kartuş",
+   "parca": "Nord 6 Dual Mesh kartuş",
+   "kartus_notu": "coili içinde",
+   "direnc_ohm": [
+    "0.15",
+    "0.4",
+    "0.6"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-6-pod-mod",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-nord-6-dual-mesh-kartus-2li-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord 5",
+   "parca_turu": "coil",
+   "parca": "RPM 3 coil",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.15",
+    "0.23"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-5-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-rpm-3-mesh-coil-5li-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord 4",
+   "parca_turu": "coil",
+   "parca": "RPM 2 coil",
+   "kartus_notu": "RPM 2 kartuşuyla",
+   "direnc_ohm": [
+    "0.16",
+    "0.23",
+    "0.25",
+    "0.3",
+    "0.6"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-4-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-rpm-2-mesh-coil-5li-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord 4",
+   "parca_turu": "coil",
+   "parca": "RPM coil",
+   "kartus_notu": "RPM kartuşuyla",
+   "direnc_ohm": [
+    "0.3",
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-4-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-rpm-mesh-dc-coil-5li-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord X 60 W",
+   "parca_turu": "coil",
+   "parca": "RPM 2 coil",
+   "kartus_notu": "RPM 2 kartuşuyla",
+   "direnc_ohm": [
+    "0.16",
+    "0.23",
+    "0.25",
+    "0.3",
+    "0.6"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-x-60-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-rpm-2-mesh-coil-5li-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord X 60 W",
+   "parca_turu": "coil",
+   "parca": "RPM coil",
+   "kartus_notu": "RPM kartuşuyla",
+   "direnc_ohm": [
+    "0.3",
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-x-60-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-rpm-mesh-dc-coil-5li-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord GT 80 W",
+   "parca_turu": "coil",
+   "parca": "RPM 3 coil",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.15",
+    "0.23"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-gt-80-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-rpm-3-mesh-coil-5li-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord 50",
+   "parca_turu": "coil",
+   "parca": "LP2 coil",
+   "kartus_notu": "LP2 kartuşuyla",
+   "direnc_ohm": [
+    "0.23",
+    "0.4",
+    "0.6"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-50-pod-sistemi",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-lp2-mesh-dc-coil-5li-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord 50",
+   "parca_turu": "coil",
+   "parca": "RPM coil",
+   "kartus_notu": "RPM kartuşuyla",
+   "direnc_ohm": [
+    "0.3",
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-50-pod-sistemi",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-rpm-mesh-dc-coil-5li-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord 50",
+   "parca_turu": "coil",
+   "parca": "Nord coil",
+   "kartus_notu": "Nord kartuşuyla",
+   "direnc_ohm": [
+    "0.6",
+    "0.8",
+    "1.4"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-50-pod-sistemi",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-nord-serisi-coil-5li-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord 2",
+   "parca_turu": "coil",
+   "parca": "RPM coil",
+   "kartus_notu": "RPM kartuşuyla",
+   "direnc_ohm": [
+    "0.3",
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-2-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-rpm-mesh-dc-coil-5li-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord 2",
+   "parca_turu": "coil",
+   "parca": "Nord coil",
+   "kartus_notu": "Nord kartuşuyla",
+   "direnc_ohm": [
+    "0.6",
+    "0.8",
+    "1.4"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-2-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-nord-serisi-coil-5li-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord Pro 25 W",
+   "parca_turu": "coil",
+   "parca": "Nord coil",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.8",
+    "1.4"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-pro-25-w-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-nord-serisi-coil-5li-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord",
+   "parca_turu": "coil",
+   "parca": "Nord coil",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.6",
+    "0.8",
+    "1.4"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-nord-serisi-coil-5li-kutu"
+  }
+ ]
+}
