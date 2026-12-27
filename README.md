@@ -2,7 +2,7 @@
 
 Cihazının adını bul, karşısındaki kartuşu ya da coili al. Burada Vaporesso XROS, Uwell Caliburn, OXVA XLIM ve SMOK Nord serileri var. Uyum bilgisi üreticilerin kendi sayfalarından doğrulandı.
 
-Son güncelleme: 26 Aralık 2026
+Son güncelleme: 27 Aralık 2026
 
 - [Vaporesso XROS](#vaporesso-xros)
 - [Uwell Caliburn](#uwell-caliburn)
@@ -89,6 +89,7 @@ Nord'da coil cihaza göre değil, takılı kartuşa göre seçilir. Kartuşun ü
 | [Nord 4](https://vanidor.com/cihazim/smok-nord-4-pod-kit) | [RPM coil](https://vanidor.com/urun/smok-rpm-mesh-dc-coil-5li-kutu), RPM kartuşuyla | 0.3, 0.4, 0.6, 0.8, 1.0, 1.2 ohm |
 | [Nord X](https://vanidor.com/cihazim/smok-nord-x-60-w-pod-kit) | [RPM 2 coil](https://vanidor.com/urun/smok-rpm-2-mesh-coil-5li-kutu), RPM 2 kartuşuyla | 0.16, 0.23, 0.25, 0.3, 0.6 ohm |
 | [Nord X](https://vanidor.com/cihazim/smok-nord-x-60-w-pod-kit) | [RPM coil](https://vanidor.com/urun/smok-rpm-mesh-dc-coil-5li-kutu), RPM kartuşuyla | 0.3, 0.4, 0.6, 0.8, 1.0, 1.2 ohm |
+| [Nord C](https://vanidor.com/cihazim/smok-nord-c-pod-kit) | [RPM 2 coil](https://vanidor.com/urun/smok-rpm-2-mesh-coil-5li-kutu) | 0.16, 0.23, 0.25, 0.3, 0.6 ohm |
 | [Nord GT](https://vanidor.com/cihazim/smok-nord-gt-80-w-pod-kit) | [RPM 3 coil](https://vanidor.com/urun/smok-rpm-3-mesh-coil-5li-kutu) | 0.15, 0.23 ohm |
 | [Nord 50](https://vanidor.com/cihazim/smok-nord-50-pod-sistemi) | [LP2 coil](https://vanidor.com/urun/smok-lp2-mesh-dc-coil-5li-kutu), LP2 kartuşuyla | 0.23, 0.4, 0.6 ohm |
 | [Nord 50](https://vanidor.com/cihazim/smok-nord-50-pod-sistemi) | [RPM coil](https://vanidor.com/urun/smok-rpm-mesh-dc-coil-5li-kutu), RPM kartuşuyla | 0.3, 0.4, 0.6, 0.8, 1.0, 1.2 ohm |

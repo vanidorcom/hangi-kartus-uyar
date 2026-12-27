@@ -1,7 +1,7 @@
 {
  "baslik": "Hangi pod cihaza hangi kartuş uyar?",
  "kaynak": "https://vanidor.com/cihazim",
- "guncelleme": "26 Aralık 2026",
+ "guncelleme": "27 Aralık 2026",
  "lisans": "CC BY 4.0",
  "satirlar": [
   {
@@ -911,54 +911,6 @@
     "1.2"
    ],
    "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-classic-pod-mod-35-w-1400mah",
-   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
-  },
-  {
-   "marka": "Uwell",
-   "seri": "Caliburn",
-   "cihaz": "Uwell Caliburn G4 Classic",
-   "parca_turu": "kartuş",
-   "parca": "GPP kartuş",
-   "kartus_notu": "",
-   "direnc_ohm": [
-    "0.4",
-    "0.6",
-    "0.9",
-    "1.2"
-   ],
-   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-classic-pod-mod-kit-35-w",
-   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-kartus-4lu-kutu"
-  },
-  {
-   "marka": "Uwell",
-   "seri": "Caliburn",
-   "cihaz": "Uwell Caliburn G4 Classic",
-   "parca_turu": "kartuş",
-   "parca": "GPP Alpha kartuş",
-   "kartus_notu": "",
-   "direnc_ohm": [
-    "0.4",
-    "0.6",
-    "0.9",
-    "1.2"
-   ],
-   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-classic-pod-mod-kit-35-w",
-   "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-gpp-alpha-kartus-4lu-kutu"
-  },
-  {
-   "marka": "Uwell",
-   "seri": "Caliburn",
-   "cihaz": "Uwell Caliburn G4 Classic",
-   "parca_turu": "kartuş",
-   "parca": "G3 kartuş",
-   "kartus_notu": "",
-   "direnc_ohm": [
-    "0.4",
-    "0.6",
-    "0.9",
-    "1.2"
-   ],
-   "cihaz_sayfasi": "https://vanidor.com/cihazim/uwell-caliburn-g4-classic-pod-mod-kit-35-w",
    "parca_sayfasi": "https://vanidor.com/urun/uwell-caliburn-g3-kartus-4lu-kutu"
   },
   {
@@ -2187,6 +2139,23 @@
    ],
    "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-x-60-w-pod-kit",
    "parca_sayfasi": "https://vanidor.com/urun/smok-rpm-mesh-dc-coil-5li-kutu"
+  },
+  {
+   "marka": "SMOK",
+   "seri": "Nord",
+   "cihaz": "SMOK Nord C 50 W",
+   "parca_turu": "coil",
+   "parca": "RPM 2 coil",
+   "kartus_notu": "",
+   "direnc_ohm": [
+    "0.16",
+    "0.23",
+    "0.25",
+    "0.3",
+    "0.6"
+   ],
+   "cihaz_sayfasi": "https://vanidor.com/cihazim/smok-nord-c-pod-kit",
+   "parca_sayfasi": "https://vanidor.com/urun/smok-rpm-2-mesh-coil-5li-kutu"
   },
   {
    "marka": "SMOK",
