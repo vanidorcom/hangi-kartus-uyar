@@ -2,6 +2,8 @@
 
 Cihazının adını bul, karşısındaki kartuşu ya da coili al. Burada Vaporesso XROS, Uwell Caliburn, OXVA XLIM ve SMOK Nord serileri var. Uyum bilgisi üreticilerin kendi sayfalarından doğrulandı.
 
+Cihazını yazarak aramak istersen [aynı liste tek sayfada](https://vanidorcom.github.io/hangi-kartus-uyar/).
+
 Son güncelleme: 27 Aralık 2026
 
 - [Vaporesso XROS](#vaporesso-xros)
